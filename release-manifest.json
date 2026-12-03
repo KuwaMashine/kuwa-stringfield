@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Stringfield 0.1.amxd",
+      "name": "Kuwa Stringfield 0.1.amxd",
+      "title": "Stringfield",
+      "slug": "stringfield",
+      "group": "sound-lab",
+      "published_before_sha256": "144e902d7641b14e7bbb70b8cc915bdbf418ed25d151162d831d512c0050d782",
+      "sha256": "aa3c7fa7588c3252e4518aaec0f4d034580a98bff2f0ba0896ac67cd4b9a802e",
+      "bytes": 124435,
+      "repository": "kuwa-stringfield",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
